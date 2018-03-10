@@ -1,7 +1,16 @@
 Welcome to the pipenv wiki!
 
 
-## Ideas
+## Known PyPIs to test against
+
+    [[source]]
+
+    url = "https://pypi.fcio.net/simple/"
+    verify_ssl = true
+    name = "pypi"
+
+
+## Hidden Features
 
 ### Custom run commands
 
