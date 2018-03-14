@@ -1,5 +1,8 @@
 Welcome to the pipenv wiki!
 
+## Feature Suggestions
+
+- Support GPG 
 
 ## Known PyPIs to test against
 
