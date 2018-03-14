@@ -7,7 +7,7 @@ Welcome to the pipenv wiki!
 
     url = "https://pypi.fcio.net/simple/"
     verify_ssl = true
-    name = "pypi"
+    name = "hynek"
 
 
 ## Hidden Features
