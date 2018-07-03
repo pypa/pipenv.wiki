@@ -73,7 +73,7 @@ auto_pipenv_shell
 
 By @ethanj. Might work with Bash as well.
 
-```bash
+```zsh
 # automatically run "pipenv shell" if we enter a pipenv project subdirectory
 # if opening a new terminal, preserve the source directory
 PROMPT_COMMAND='prompt'
