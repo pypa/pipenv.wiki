@@ -2,7 +2,7 @@
 
 ## Bash
 
-By @joapo:
+By @joaqo:
 
 ```bash
 # Activate current folder's pipenv virtualenv
