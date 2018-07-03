@@ -10,9 +10,9 @@ By @joapo:
 workon() {
     if [ $# -eq 0 ]
     then
-        source $(pipenv --venv)/bin/activate
+        source "$(pipenv --venv)/bin/activate"
     else
-        source ~/.virtualenvs/$1/bin/activate
+        source "~/.virtualenvs/$1/bin/activate"
     fi
 }
 
