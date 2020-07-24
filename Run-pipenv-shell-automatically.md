@@ -1,4 +1,10 @@
-> **Note:** `pipenv run` should cover most use cases, and has the extra benefit of being able to run [commands pre-scripted in Pipfile](https://docs.pipenv.org/advanced/#custom-script-shortcuts). It is recommended in general. For those preferring `pipenv shell`, however, the following tricks should be useful.
+> **Note:** `pipenv run` should cover most use cases, and has the extra benefit of being able to run [commands pre-scripted in Pipfile](https://pipenv.pypa.io/en/latest/advanced/#custom-script-shortcuts). It is recommended in general. For those preferring `pipenv shell`, however, the following tricks should be useful.
+
+## [`pipenv-activate`](https://github.com/Intersec/pipenv-activate)
+
+By @nicopauss. Should work in all POSIX shells. Unlike `pipenv shell`, the virtual environment is directly loaded in the current environment and thus it will not start a new sub-shell when the virtual environment is activated.
+
+Similar to `pipenv run` or `pipenv shell`, when a `.env` is present, it will be loaded when the virtual environment is activated.
 
 ## Bash
 
